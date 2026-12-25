@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little World for Limu 💗</title>
+<style>
+:root{--pink:#ff8fb8;--rose:#ffd2e2;--ink:#241526;--cream:#fff7fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 15% 10%,#48213f 0,#21172d 38%,#100f20 100%);color:#fff7fb;font-family:Georgia,"Noto Serif Bengali",serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.25;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:38px 38px}
+.wrap{max-width:900px;margin:auto;padding:24px 18px 70px;position:relative}
+.hero{min-height:92vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;color:#ffb8d0;font:11px Arial,sans-serif}
+h1{font-size:clamp(42px,9vw,76px);line-height:1.08;margin:18px 0 10px;color:#ffe4ee;text-shadow:0 0 30px #ff79ad66}
+h1 span{display:block;color:#ff9fc2;font-style:italic}
+.sub{max-width:540px;color:#e8cbd9;line-height:1.9;font-size:16px}
+button{border:0;border-radius:999px;padding:14px 24px;background:linear-gradient(120deg,#ff9fc2,#ffd1df);color:#34182c;font-weight:bold;font-size:15px;cursor:pointer;box-shadow:0 8px 30px #ff7cac44;transition:.2s}
+button:hover{transform:translateY(-2px)}
+.gift{font-size:76px;margin:28px 0 16px;cursor:pointer;filter:drop-shadow(0 0 18px #ff82b5);animation:bob 2s infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(4deg)}}
+section{margin:34px 0;padding:30px 22px;border:1px solid #ffffff20;border-radius:26px;background:linear-gradient(145deg,#ffffff12,#ffffff05);backdrop-filter:blur(8px);box-shadow:0 18px 60px #0003}
+h2{font-size:30px;color:#ffc2d8;text-align:center;margin:0 0 18px}
+.center{text-align:center}.muted{color:#e3c5d5;line-height:1.9}
+.reveal{display:none;animation:fade .8s ease}.reveal.show{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.cake{font-size:68px;text-align:center;margin:12px}
+.photo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.photo{min-height:150px;border:1px dashed #ffb5d0aa;border-radius:18px;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;color:#ffd5e4;background:#ffffff09;overflow:hidden}
+.photo img{width:100%;height:190px;object-fit:cover;border-radius:12px}
+input[type=file]{max-width:100%;color:#f9dce8;font:13px Arial}
+.letter{font-size:18px;line-height:2;color:#ffedf4;white-space:pre-line}
+.signature{color:#ff9fc2;font-style:italic;font-size:22px;text-align:right;margin-top:20px}
+footer{text-align:center;color:#bfa5b7;font:12px Arial,sans-serif;padding:30px 0}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:3}
+.heart{position:absolute;bottom:-30px;animation:float 7s linear forwards;opacity:.8}
+@keyframes float{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+.small{font:12px Arial,sans-serif;color:#cbb2c2}
+@media(max-width:560px){section{padding:24px 17px}.photo-grid{grid-template-columns:1fr 1fr}.photo{min-height:120px}.letter{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+<main class="wrap">
+  <header class="hero">
+    <div class="eyebrow">A tiny surprise • made with love</div>
+    <h1>A Little World<br><span>for আমার পাখি</span></h1>
+    <p class="sub">কিছু মানুষ থাকে, যাদের জন্য একটা দিন নয়—পুরো পৃথিবীটাই একটু বেশি সুন্দর লাগে। আজকের এই ছোট্ট পৃথিবীটা শুধু তোমার জন্য। 🦋</p>
+    <div class="gift" id="gift" title="ট্যাপ করো">🎁</div>
+    <button id="openBtn">তোমার সারপ্রাইজ খুলে দেখো ✨</button>
+    <p class="small">একটু সময় নিয়ে নিচে পড়ো…</p>
+  </header>
+
+  <div id="surprise" class="reveal">
+    <section class="center">
+      <div class="eyebrow">today is all about you</div>
+      <h2>শুভ জন্মদিন, আমার পাখি! 🎂</h2>
+      <div class="cake">🎂🕯️</div>
+      <p class="muted">আজকের দিনটা তোমার মতোই মিষ্টি, নরম আর সুন্দর হোক। তোমার প্রতিটা নতুন সকাল নিয়ে আসুক নতুন আশা, আর প্রতিটা রাত ভরে থাকুক শান্তিতে।</p>
+    </section>
+
+    <section>
+      <h2>একটু স্মৃতির অ্যালবাম 📸</h2>
+      <p class="muted center">এখানে তোমাদের পছন্দের ছবি যোগ করতে পারো। ছবি বাছাই করলে এই পেজেই দেখা যাবে।</p>
+      <div class="photo-grid">
+        <label class="photo">🌸 প্রথম স্মৃতি<br><input type="file" accept="image/*" class="pick"></label>
+        <label class="photo">🦋 প্রিয় মুহূর্ত<br><input type="file" accept="image/*" class="pick"></label>
+        <label class="photo">🌙 হাসির দিন<br><input type="file" accept="image/*" class="pick"></label>
+        <label class="photo">💗 আরেকটি স্মৃতি<br><input type="file" accept="image/*" class="pick"></label>
+      </div>
+    </section>
+
+    <section>
+      <h2>তোমার জন্য কয়েকটা কথা 💌</h2>
+      <div class="letter">প্রিয় লিমু,
+
+জন্মদিনে তোমাকে শুধু একটা wish করতে চাই না—চাই, তোমার জীবনের প্রতিটা দিন যেন সুন্দর হয়। তুমি যেন নিজের স্বপ্নগুলো পূরণ করতে পারো, মন খুলে হাসতে পারো, আর কখনো নিজের মূল্য ভুলে না যাও।
+
+আমাদের গল্পে অনেক রকম দিন এসেছে—হাসি, অভিমান, দূরত্ব, আবার অনেক সুন্দর স্মৃতিও। সবকিছুর মাঝেও তোমার ভালো থাকাটা আমার কাছে গুরুত্বপূর্ণ।
+
+আজকের দিনে আমার চাওয়া খুব ছোট: নিজের যত্ন নিও, নিজের স্বপ্নকে ভালোবেসো, আর জীবনের ছোট ছোট আনন্দগুলো উপভোগ করো।
+
+তোমার নতুন বছরটা হোক রঙিন, শান্তিময় আর ভালোবাসায় ভরা। আল্লাহ তোমাকে সবসময় ভালো রাখুন।</div>
+      <div class="signature">— তোমার সাজ্জাদ ❤️</div>
+    </section>
+
+    <section class="center">
+      <h2>একটা ছোট্ট wish 🌷</h2>
+      <p class="muted">চোখ বন্ধ করে একটা ইচ্ছা করো… তারপর নিচের বোতামটা চাপো।</p>
+      <div style="font-size:46px;margin:15px">✨ 🦋 ✨</div>
+      <button id="wishBtn">আমার wish পাঠাও 💖</button>
+      <p id="wishText" class="muted reveal">তোমার সব ভালো চাওয়া একদিন সত্যি হোক, লিমু। Happy Birthday! 🌸</p>
+    </section>
+  </div>
+  <footer>Made with care, just for আমার পাখি • 💗</footer>
+</main>
+<script>
+const openBtn=document.getElementById('openBtn'), surprise=document.getElementById('surprise');
+function openGift(){surprise.classList.add('show');openBtn.textContent='সারপ্রাইজ খুলে গেছে 💗';surprise.scrollIntoView({behavior:'smooth'});burst();}
+openBtn.addEventListener('click',openGift);document.getElementById('gift').addEventListener('click',openGift);
+document.getElementById('wishBtn').addEventListener('click',()=>{const t=document.getElementById('wishText');t.classList.add('show');burst();});
+function burst(){for(let i=0;i<22;i++){let h=document.createElement('span');h.className='heart';h.textContent=['💗','💕','🌸','✨','🦋'][Math.floor(Math.random()*5)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*20)+'px';h.style.animationDuration=(4+Math.random()*4)+'s';document.getElementById('hearts').appendChild(h);setTimeout(()=>h.remove(),8500);}}
+document.querySelectorAll('.pick').forEach(inp=>inp.addEventListener('change',e=>{const file=e.target.files[0];if(!file)return;const label=e.target.closest('.photo');const img=document.createElement('img');img.src=URL.createObjectURL(file);label.innerHTML='';label.appendChild(img);}));
+setTimeout(burst,700);
+</script>
+</body>
+</html>
